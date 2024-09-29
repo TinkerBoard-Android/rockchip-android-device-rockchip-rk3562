@@ -55,3 +55,6 @@ on property:cts_gts.status=true
 on early-init
     write /sys/devices/system/cpu/cpufreq/policy0/scaling_governor performance
     write /sys/class/devfreq/dmc/governor performance
+
+    # usb controller
+    setprop sys.usb.controller "fe500000.usb"
