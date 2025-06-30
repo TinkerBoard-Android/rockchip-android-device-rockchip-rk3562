@@ -33,3 +33,7 @@ genfscon sysfs /devices/platform/ff890000.mmc/mmc_host/mmc1     u:object_r:sysfs
 genfscon sysfs /devices/platform/ff200000.i2c/i2c-0/0-0022/power_supply/tcpm-source-psy-0-0022  u:object_r:sysfs_batteryinfo:s0
 genfscon sysfs /devices/platform/ff200000.i2c/i2c-0/0-0022/power_supply/tcpm-source-psy-0-0022/wakeup15 u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/ff230030.pwm/wakeup    u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/ff320000.gpu/private_gpu_mem	u:object_r:sysfs_gpu:s0
+genfscon sysfs /devices/platform/ff320000.gpu/total_gpu_mem	u:object_r:sysfs_gpu:s0
+genfscon sysfs /devices/platform/ff320000.gpu/gpuinfo		u:object_r:sysfs_gpu:s0
+genfscon sysfs /devices/platform/ff320000.gpu/kprcs		u:object_r:sysfs_gpu:s0
